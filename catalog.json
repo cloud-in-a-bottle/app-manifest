@@ -88,7 +88,7 @@
     {
       "name": "calibre-web",
       "title": "Calibre-Web",
-      "description": "Self-hosted web app for browsing, reading, and downloading your ebook library, with an OPDS feed, Kobo sync, and per-user access \u2014 a clean web front end for a Calibre library.",
+      "description": "Read and manage your ebook library in the browser.",
       "repo_url": "https://github.com/cloud-in-a-bottle/bottled-calibre-web",
       "repo_ref": "",
       "icon_url": "",
@@ -770,5 +770,5 @@
       "docs_url": "https://github.com/cloud-in-a-bottle/bottled-vaultwarden#readme"
     }
   ],
-  "generated_at": "2026-11-03T04:36:23Z"
+  "generated_at": "2026-12-16T19:04:09Z"
 }

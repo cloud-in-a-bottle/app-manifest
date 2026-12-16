@@ -1,7 +1,7 @@
 [app]
 name = "calibre-web"
 title = "Calibre-Web"
-description = "Self-hosted web app for browsing, reading, and downloading your ebook library, with an OPDS feed, Kobo sync, and per-user access — a clean web front end for a Calibre library."
+description = "Read and manage your ebook library in the browser."
 repo_url = "https://github.com/cloud-in-a-bottle/bottled-calibre-web"
 # Application: https://github.com/janeczku/calibre-web/blob/0.6.26/cps/__init__.py
 license = "GPL-3.0-or-later"
