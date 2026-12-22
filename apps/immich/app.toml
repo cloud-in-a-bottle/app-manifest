@@ -1,0 +1,12 @@
+[app]
+name = "immich"
+title = "Immich"
+description = "Photo and video library with phone backup, smart search, face recognition and shared albums."
+repo_url = "https://github.com/cloud-in-a-bottle/bottled-immich"
+# Application: https://github.com/immich-app/immich/blob/v4.0.1/LICENSE
+license = "AGPL-3.0"
+packaging_license = "MIT"
+website_url = "https://immich.app"
+docs_url = "https://github.com/cloud-in-a-bottle/bottled-immich#readme"
+tags = ["photos", "videos", "gallery", "backup", "self-hosted"]
+categories = ["entertainment", "privacy"]

@@ -277,6 +277,29 @@
       "docs_url": "https://github.com/imbue-ai/catalyst#readme"
     },
     {
+      "name": "immich",
+      "title": "Immich",
+      "description": "Photo and video library with phone backup, smart search, face recognition and shared albums.",
+      "repo_url": "https://github.com/cloud-in-a-bottle/bottled-immich",
+      "repo_ref": "",
+      "icon_url": "",
+      "tags": [
+        "photos",
+        "videos",
+        "gallery",
+        "backup",
+        "self-hosted"
+      ],
+      "categories": [
+        "entertainment",
+        "privacy"
+      ],
+      "website_url": "https://immich.app",
+      "docs_url": "https://github.com/cloud-in-a-bottle/bottled-immich#readme",
+      "license": "AGPL-3.0",
+      "packaging_license": "MIT"
+    },
+    {
       "name": "jellyfin",
       "title": "Jellyfin",
       "description": "Free software media server for streaming your own movies, TV, music, and photos to any device.",
@@ -770,5 +793,5 @@
       "docs_url": "https://github.com/cloud-in-a-bottle/bottled-vaultwarden#readme"
     }
   ],
-  "generated_at": "2026-12-16T19:04:09Z"
+  "generated_at": "2026-12-22T22:35:37Z"
 }
